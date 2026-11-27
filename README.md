@@ -8,8 +8,6 @@ Automação em Python que verifica de tempos em tempos se uma lista de sites est
 
 **O ganho:** a verificação roda sozinha a cada 5 minutos. Quando algo dá errado, o aviso chega no celular, e eu fico sabendo antes de precisar do serviço.
 
-> ✏️ *Adapte este parágrafo com a sua história real (ex.: o site da faculdade, um servidor do trabalho, o roteador de casa).*
-
 ## 2. Arquitetura e Fluxo de Funcionamento
 
 ```
