@@ -76,25 +76,19 @@ python monitor.py
 
 ## 5. Demonstração (Resultados)
 
-> 📸 *Coloque aqui um print do terminal rodando e um print do alerta chegando no Telegram.*
-
-Exemplo de saída no terminal:
+Saída no terminal durante um teste com um site inexistente e uma página 404:
 ```
-Monitor iniciado: verificando a cada 5 minuto(s). Ctrl+C para parar.
-
-[14:30:00] Verificando 3 sites...
-  OK       Google (180 ms)
-  OK       GitHub (350 ms)
+[16:53:52] Verificando 3 sites...
+  OK       Google (217 ms)
   PROBLEMA Site Teste está fora do ar (erro de conexão)
+  PROBLEMA Pagina 404 respondeu com erro HTTP 404
   -> Alerta enviado no Telegram
 ```
 
-Mensagem recebida no Telegram:
-```
-⚠️ ALERTA DO MONITOR
+Alerta recebido no celular:
 
-🔴 Site Teste está fora do ar (erro de conexão)
-```
+<img src="docs/alerta-telegram.jpg" alt="Alerta do monitor recebido no Telegram" width="300">
+
 
 ## 6. Melhorias Futuras (Roadmap)
 
