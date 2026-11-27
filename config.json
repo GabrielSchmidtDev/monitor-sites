@@ -1,0 +1,9 @@
+{
+  "intervalo_minutos": 5,
+  "limite_lentidao_ms": 2000,
+  "sites": [
+    { "nome": "Google", "url": "https://www.google.com" },
+    { "nome": "GitHub", "url": "https://github.com" },
+    { "nome": "Senac RS", "url": "https://www.senacrs.com.br" }
+  ]
+}
